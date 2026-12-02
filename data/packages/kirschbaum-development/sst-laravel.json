@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "kirschbaum-development/sst-laravel",
+    "description": "Deploy robust, auto-scalable Laravel applications to AWS Fargate using SST and Docker",
+    "repository": "https://github.com/kirschbaum-development/sst-laravel",
+    "first_party": false,
+    "ports": {}
+}
