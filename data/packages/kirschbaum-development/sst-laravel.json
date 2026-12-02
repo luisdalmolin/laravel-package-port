@@ -8,7 +8,7 @@
         "rust": {
             "status": "ported",
             "name": "sst-laravel",
-            "url": "https://github.com/kirschbaum-development/sst-laravel/blob/main/docs/rust.md",
+            "url": "https://docs.kirschbaumdevelopment.com/projects/sst-laravel/reference/docs/rust/",
             "notes": "The same package deploys Laravel Rust apps with `type: \"rust\"`. Experimental."
         }
     }
