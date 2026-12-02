@@ -4,5 +4,12 @@
     "description": "Deploy robust, auto-scalable Laravel applications to AWS Fargate using SST and Docker",
     "repository": "https://github.com/kirschbaum-development/sst-laravel",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "sst-laravel",
+            "url": "https://github.com/kirschbaum-development/sst-laravel/blob/main/docs/rust.md",
+            "notes": "The same package deploys Laravel Rust apps with `type: \"rust\"`. Experimental."
+        }
+    }
 }
